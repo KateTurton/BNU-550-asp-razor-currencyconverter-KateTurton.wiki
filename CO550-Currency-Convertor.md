@@ -11,7 +11,7 @@ is entered.
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]*     
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME AND EMAIL ADDRESS]*
+![Email 1](https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/blob/master/Images/2021-10-21.png)
 
 
 ## Task 2 (4 marks)
