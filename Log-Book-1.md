@@ -26,7 +26,7 @@ Kate Turton
 
 Explain the difference between client-side code and server-side code.
 
-[INSERT ANSWER HERE]
+[Client-side code and server-side is also known as front-end and back-end. The client-side of a website relates to the web browser, whilst the server-side stores the source code. In web application, the client is a web browser such as the internet explorer, google chrome and firefox. The server is a web application at a remote location that processes the web request and send pages to the client. Although web applications contain code which is processed on the client's browser or the web server, web applications]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
