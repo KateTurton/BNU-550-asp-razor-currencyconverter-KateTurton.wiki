@@ -25,7 +25,7 @@ Screenshot your code and working UI where appropriate
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 
 [ASP.NET Core 5.0 MVC Movies Tutorial](https://docs.microsoft.com/en-gb/aspnet/core/tutorials/first-mvc-app/start-mvc?view=aspnetcore-5.0&tabs=visual-studio)     
-[MVC Movies repository](https://github.com/BNU-550/asp-mvc-movies-KateTurton)
+
 
 Provide suitable evidence in the form of screenshots that you have:
 1. Created an MVC App
@@ -36,6 +36,7 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
+[MVC Movies repository](https://github.com/BNU-550/asp-mvc-movies-KateTurton)
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 3 Razor Pages Contoso (10 marks)
