@@ -26,10 +26,10 @@ Kate Turton
 
 Explain the difference between client-side code and server-side code.
 
-Client-side code and server-side is also known as front-end and back-end. The client-side of a website relates to the web browser, whilst the server-side stores the source code. In web application, the client is a web browser such as the internet explorer, google chrome and firefox. The server is a web application at a remote location that processes the web request and send pages to the client. Although web applications contain code which is processed on the client's browser or the web server, web applications
-The client-side code refers to the web browser, and the server-side refers to where the data and source code is located. This is also known as front-end(client-side) and back-end(server-side).  
-The client-side code is executed on the browser which involves languages such as JavaScript and HTML. The client-side script itself can be viewed by a user if they choose to view the source code of the page. 
-The server-side code is executed on the web server, where data storage occurs. The common server-side languages used are Python, Ruby, PHP and Java. 
+**Client-side code and server-side is also known as front-end and back-end. The client-side of a website relates to the web browser, whilst the server-side stores the source code. In web application, the client is a web browser such as the internet explorer, google chrome and firefox. The server is a web application at a remote location that processes the web request and send pages to the client. Although web applications contain code which is processed on the client's browser or the web server, web applications**
+**The client-side code refers to the web browser, and the server-side refers to where the data and source code is located. This is also known as front-end(client-side) and back-end(server-side).  **
+**The client-side code is executed on the browser which involves languages such as JavaScript and HTML. The client-side script itself can be viewed by a user if they choose to view the source code of the page. **
+**The server-side code is executed on the web server, where data storage occurs. The common server-side languages used are Python, Ruby, PHP and Java. **
 
 
 ## Question 4 (2 marks)
