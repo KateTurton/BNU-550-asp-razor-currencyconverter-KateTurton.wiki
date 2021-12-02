@@ -81,7 +81,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+**One benefit of using the EF approach compared to direct database querying is saving time and increasing a developer’s productivity. Instead of making direct queries to the database, the EF approach saves a lot of time by avoiding trivial and repetitive code. **
 
 ## Question 6 (6 marks)
 
@@ -92,10 +92,17 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+**In Database First approach, the Database and the tables are created first. This is followed by creating an entity data Model using the database which was initially created. The benefits of this approach is that there is a graphical user interface, and it also provides a simpler approach to create the data model. **
+
+**The Model First approach, enables a developers to first create relationships, entities and inheritance hierarchies using the Visual Designer in Visual Studio. The completion of this model can be used to generate entities, the context class and the database script from the initial model. **
+
+**In the Code First approach, we are required to create entity classes with the properties defined within them. Once these classes are created, the Entity Framework will create the database and tables based on the classes. Ultimately the database is created from the code. If you wish to change anything in the database tables afterwards, you will need to make changes in the entity classes in the code file and run database again via the Package Manager Console.  (www.entityframeworktutorial.net n.d.)**
+
+**Each approach begins from a different part of the same cycle. The Database First approach might be more appropriate for bigger projects, where as the Code First Approach might be more appropriate for smaller applications. If you are starting from the beginning and have no domain classes or an existing database, the Model First Approach would be a better option. (www.c-sharpcorner.com, n.d.)**
+
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+**ASP.NET Razor Pages tutorial is using the Code-First Approach, as we establish our entity classes, then the code is added into each class, (student, Enrolment and Course) once this was complete the database was generated. **
