@@ -10,14 +10,14 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
      
 
-![Email 1](https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/blob/master/Images/converter1.png)
+![Email 1]![](https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/blob/master/Images/converter1.png)
 
 
 ## Task 2 (4 marks)
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+*https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/tree/master/RazorcurrenceyConvertor*
 
 Kate Turton
 
