@@ -16,9 +16,12 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[https://github.com/KateTurton/RazorPagesMovies.git]
 ![](https://github.com/KateTurton/RazorPagesMovies/blob/master/Images/MoviesRazor1.png)
 
+![](https://github.com/KateTurton/RazorPagesMovies/blob/master/Images/MoviesRazor2.png)
+
+![](https://github.com/KateTurton/RazorPagesMovies/blob/master/Images/MoviesRazormodelandScafolding.png)
  
 ## Task 2 MVC Movies (8 Marks)
 
@@ -37,6 +40,9 @@ Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
 [MVC Movies repository](https://github.com/BNU-550/asp-mvc-movies-KateTurton)
+
+![](https://github.com/KateTurton/RazorPagesMovies/blob/master/Images/MoviesRazor2.png)
+
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 3 Razor Pages Contoso (10 marks)
