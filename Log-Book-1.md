@@ -10,7 +10,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
      
 
-![Email 1](https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/blob/master/Images/2021-10-21.png)
+![Email 1](https://github.com/KateTurton/BNU-550-asp-razor-currencyconverter-KateTurton/blob/master/Images/converter1.png)
 
 
 ## Task 2 (4 marks)
