@@ -38,11 +38,14 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[https://github.com/BNU-550/asp-mvc-movies-KateTurton.git]
 [MVC Movies repository](https://github.com/BNU-550/asp-mvc-movies-KateTurton)
 
-![](https://github.com/KateTurton/RazorPagesMovies/blob/master/Images/MoviesRazor2.png)
+![](https://github.com/BNU-550/asp-mvc-movies-KateTurton/blob/master/Images/MvcMovies1.png)
 
+![](https://github.com/BNU-550/asp-mvc-movies-KateTurton/blob/master/Images/MvcMoviesModels.png)
+
+![](https://github.com/BNU-550/asp-mvc-movies-KateTurton/blob/master/Images/MvcMoviesScaffolding.png)
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 3 Razor Pages Contoso (10 marks)
