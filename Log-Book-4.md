@@ -9,9 +9,15 @@
 
 
 3. What is clone
+**The term clone means to replicate the exact copy from an ancestor in order to create an identical copy. A repository can be cloned from Github to a local computer making it easier to fix and merge conflicts, add and remove files, and push larger commits. Cloning a repository pulls down a full copy of all the repository data that was stored in Github at that point and time, including all versions of every file and folder for the project. This provides the ability to work with the whole repository more freely without the limitations of which files can be worked on. Developers can work on feature files and make changes safely without affecting the original files, then they can later use git push to share their branch with the remote repository, open a pull request to compare the changes with collaborators, test and deploy as required from the branch and merge into the master branch.**
 
 4. What is branching
+
+**Branch in Git is likened to the branch of a tree which provides the developer a way to keep developing and coding a new feature or modification to the software without affecting the main part of the project. Branches can also be described as creating another line of development in a project. The primary or default branch in Git is known as the master branch, similar to the trunk of a tree this is created once the repository is created. Branch in Git is lightweight in terms of the data they carry. In some version control control like the SVN, Once a branch is created, the whole main code from the branch is copied to the newly created branch, however in Git, the code is separated only from the point of creation of the branch which can then be used to start development. Branches provides the freedom to independently work on different modules and merge them once finished.**
+
 5. What is a pull request
+
+Pull requests is a information sent by the developer to the remote server, including others working to maintain it that there are some updated commits that needs to be looked over and integrated with the remote repository. Once accepted, the remote repo will run git pull against the developers local repository supporting integration. Pull request is considered as the backbone of an open source collaborative service because it allows developers to contribute useful codes to a project. This feature is usually found on on the menu bar of repository, which shows a list of open and closed requests that can be filtered through, allowing developers top view comments made by the requester as well as the associated commits. 
 6. What is an Issue
 
 [INSERT ANSWER HERE]
