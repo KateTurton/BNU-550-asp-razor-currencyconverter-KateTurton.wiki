@@ -37,7 +37,7 @@ Why it is useful for building web interface layouts. How many columns is the boo
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+It would not be advantageous as it would first consume time and energy. It would also be prone to errors and issues. It is time-consuming as you will be setting up persistent storage for user information and keeping an eye out for potential security flaws. The system that already exists for this type of functionality is ASP.Net Core Identity which allow you to add a login and register razor page. You have to enable authentication to have this functionality included in your database.(www.c-sharpcorner.com, n.d.)
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
@@ -47,7 +47,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+The question mark in this method declaration means that the result will be called as an integer but also can be given a value of null(nothing). 
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
